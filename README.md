@@ -1,6 +1,6 @@
 # Lucas Carvalho de Medeiros | Game & XR Portfolio
 
-[View the live portfolio](https://lucas-carvalho-game-xr.drigermonstro.chatgpt.site)
+[View the live portfolio](https://portfolio-game-dev-nu.vercel.app/)
 
 I’m a software developer based in Brasília, Brazil. This portfolio shows how I build interactive experiences in Unity and Godot, from voice interactions on Meta Quest to gameplay prototypes. Each project includes a short demo and details on what I implemented.
 
