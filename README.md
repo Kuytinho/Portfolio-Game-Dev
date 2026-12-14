@@ -1,16 +1,39 @@
-# Portfólio de Lucas Carvalho de Medeiros
+# Lucas Carvalho de Medeiros | Game & XR Portfolio
 
-Site estático. O HTML (com CSS embutido) fica em `index.html`, as interações em `interactions.js` e as fotos e vídeos em `media/`. Não precisa instalar dependências, configurar variáveis ou compilar.
+[View the live portfolio](https://lucas-carvalho-game-xr.drigermonstro.chatgpt.site)
 
-## Publicar na Vercel
+I’m a software developer based in Brasília, Brazil. This portfolio shows how I build interactive experiences in Unity and Godot, from voice interactions on Meta Quest to gameplay prototypes. Each project includes a short demo and details on what I implemented.
 
-1. Extraia o ZIP. Envie `index.html`, `interactions.js` e a pasta `media/` para a raiz de um repositório Git.
-2. No painel da Vercel, importe esse repositório em **Add New → Project**.
-3. Em **Framework Preset**, escolha **Other**. Deixe o comando de build vazio e use a raiz do projeto como pasta de saída. Se já houver uma configuração apontando para `dist` ou `public`, remova-a ou defina a saída como `.`.
-4. Clique em **Deploy** e teste o endereço de produção em uma janela anônima.
+## Featured projects
 
-Se já usa a CLI da Vercel, também pode rodar `vercel --prod` na pasta extraída, usando as mesmas configurações.
+- **César Lattes** · Unity, C#, Meta Quest 3S. A voice-driven VR character developed at IBICT. I implemented controller-triggered recording and integrated transcription, AI responses, and speech playback with the character’s animation states.
+- **Sopa de Macaco** · Unity, personal project in development. The portfolio shows gameplay from *Caos Diplomático*, a kart-racing minigame. I built the karts and the initial track layout.
+- **Jornada Oceânica** · Godot 4, GDScript, OpenXR. A VR submarine experience developed at IBICT. I built branching player choices and connected them to narration, subtitles, scene transitions, and cockpit feedback.
 
-## Testar localmente
+## Repository structure
 
-Abra `index.html` ou rode `python -m http.server 8000` nessa pasta e acesse http://localhost:8000.
+```text
+index.html       Portfolio content and styles
+interactions.js  Interactive diagrams and optional Instagram embed
+media/           Project videos, poster images, and photos
+```
+
+This repository contains the portfolio website, not the Unity or Godot project files. The site uses plain HTML, CSS, and JavaScript, with no build step or environment variables.
+
+## Run locally
+
+Open `index.html` in a browser, or run this from the repository root if you have Python installed:
+
+```sh
+python -m http.server 8000
+```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+## Deploy to Vercel
+
+Import the repository into Vercel. Choose **Other** as the framework preset, leave the **Build Command** empty, and serve the repository root (where `index.html` lives). Deploy and open the production URL in a private browser window to check that the site and videos are publicly accessible.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/kuytinho/) · [lucas.c.mdeiros@gmail.com](mailto:lucas.c.mdeiros@gmail.com)
